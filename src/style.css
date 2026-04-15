@@ -1,5 +1,25 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
+#pokerCard {
+    width: 300px;
+    height: 450px;
+    border-radius: 15px;
+}
 
-body{
-    background: white;
+.number {
+    font-size: 10rem;
+}
+
+
+.rotate-icon {
+    transform: rotate(180deg);
+}
+
+
+.heart,
+.diamond {
+    color: red;
+}
+
+.spade,
+.club {
+    color: black;
 }
